@@ -1,0 +1,10 @@
+<div class="history-container">
+  <h3>היסטוריית ניחושים:</h3>
+  <ul>
+      <li *ngFor="let item of results">
+        <span class="guess-text">ניחוש: {{ item.guess.join('') }}</span>
+        <span class="bull-badge">בולים: {{ item.bulls }}</span>
+        <span class="hit-badge">פגיעות: {{ item.hits }}</span>
+      </li>
+  </ul>
+</div>

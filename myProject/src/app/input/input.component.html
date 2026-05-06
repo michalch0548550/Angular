@@ -1,0 +1,13 @@
+<div class="guess-container">
+  <h3>הכנס את הניחוש שלך:</h3>
+  
+  <input 
+    type="text" 
+    #guessInput 
+    placeholder="לדוגמה: 1234" 
+    maxlength="4">
+
+  <button (click)="sendGuess(guessInput.value); guessInput.value = ''">
+    בדוק ניחוש
+  </button>
+</div>
